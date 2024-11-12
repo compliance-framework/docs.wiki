@@ -32,7 +32,7 @@ The second piece we need are some policies to validate the data collected by the
 
 To do this we'll use the policies we've created for the local-ssh plugin, and build them to a shareable bundle.
 
-```
+```shell
 git clone git@github.com:compliance-framework/plugin-local-ssh-policies.git
 pushd plugin-local-ssh-policies
 make build
@@ -45,7 +45,7 @@ In the `plugin-local-ssh-policies/dist/` directory, you will see a bundle.tar.gz
 
 For the final piece of the puzzle, we'll clone and run the agent with the plugin and policies. 
 
-```
+```shell
 git clone git@github.com:compliance-framework/agent.git
 pushd agent/
 go run main.go agent \
